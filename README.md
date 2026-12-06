@@ -68,4 +68,28 @@ Streamlit Interface
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/usermaddy2003/rag-based-ai/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Array
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
