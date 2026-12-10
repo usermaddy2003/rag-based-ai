@@ -69,12 +69,14 @@ Streamlit Interface
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/usermaddy2003/rag-based-ai/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/usermaddy2003/rag-based-ai/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/usermaddy2003/rag-based-ai/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/usermaddy2003/rag-based-ai/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/usermaddy2003/rag-based-ai/tree/master/2301-match-substring-after-replacement) |
 ## Depth-First Search
 |  |
@@ -111,6 +113,7 @@ Streamlit Interface
 ## Hash Table
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/usermaddy2003/rag-based-ai/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/usermaddy2003/rag-based-ai/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
 |  |
