@@ -97,6 +97,7 @@ Streamlit Interface
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/usermaddy2003/rag-based-ai/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/usermaddy2003/rag-based-ai/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
 ## Graph Theory
@@ -153,6 +154,7 @@ Streamlit Interface
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/usermaddy2003/rag-based-ai/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/usermaddy2003/rag-based-ai/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
@@ -178,8 +180,13 @@ Streamlit Interface
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/usermaddy2003/rag-based-ai/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/usermaddy2003/rag-based-ai/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/usermaddy2003/rag-based-ai/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/usermaddy2003/rag-based-ai/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
