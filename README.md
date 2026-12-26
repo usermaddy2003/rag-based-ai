@@ -80,6 +80,7 @@ Streamlit Interface
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/usermaddy2003/rag-based-ai/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/usermaddy2003/rag-based-ai/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/usermaddy2003/rag-based-ai/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
@@ -93,6 +94,7 @@ Streamlit Interface
 | [2301-match-substring-after-replacement](https://github.com/usermaddy2003/rag-based-ai/tree/master/2301-match-substring-after-replacement) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/usermaddy2003/rag-based-ai/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/usermaddy2003/rag-based-ai/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/usermaddy2003/rag-based-ai/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/usermaddy2003/rag-based-ai/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Depth-First Search
 |  |
@@ -142,6 +144,7 @@ Streamlit Interface
 | [2295-replace-elements-in-an-array](https://github.com/usermaddy2003/rag-based-ai/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/usermaddy2003/rag-based-ai/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/usermaddy2003/rag-based-ai/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/usermaddy2003/rag-based-ai/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
 | ------- |
@@ -172,6 +175,7 @@ Streamlit Interface
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/usermaddy2003/rag-based-ai/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/usermaddy2003/rag-based-ai/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
