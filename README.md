@@ -93,6 +93,7 @@ Streamlit Interface
 | [2295-replace-elements-in-an-array](https://github.com/usermaddy2003/rag-based-ai/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/usermaddy2003/rag-based-ai/tree/master/2301-match-substring-after-replacement) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/usermaddy2003/rag-based-ai/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/usermaddy2003/rag-based-ai/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/usermaddy2003/rag-based-ai/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/usermaddy2003/rag-based-ai/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/usermaddy2003/rag-based-ai/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -107,6 +108,7 @@ Streamlit Interface
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/usermaddy2003/rag-based-ai/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/usermaddy2003/rag-based-ai/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -127,6 +129,7 @@ Streamlit Interface
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/usermaddy2003/rag-based-ai/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/usermaddy2003/rag-based-ai/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/usermaddy2003/rag-based-ai/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/usermaddy2003/rag-based-ai/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/usermaddy2003/rag-based-ai/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -195,4 +198,13 @@ Streamlit Interface
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/usermaddy2003/rag-based-ai/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/usermaddy2003/rag-based-ai/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/usermaddy2003/rag-based-ai/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/usermaddy2003/rag-based-ai/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
